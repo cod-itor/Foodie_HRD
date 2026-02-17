@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodieland</title>
+    <link href="../src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="border-b border-gray-200 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <nav class="flex items-center justify-between h-20">
+          <div class="flex items-center shrink-0">
+            <a href="index.html" class="inline-flex items-center">
+              <img
+                src="../images/index/Foodieland.png"
+                alt="Foodieland logo"
+                class="max-h-2 w-auto"
+              />
+            </a>
+          </div>
+          <ul
+            class="hidden md:flex space-x-10 text-sm font-medium text-gray-700"
+          >
+            <li><a href="index.html" class="hover:text-black">Home</a></li>
+            <li>
+              <a href="RecipeListPage.html" class="hover:text-black">Recipes</a>
+            </li>
+            <li>
+              <a href="BlogListPage.html" class="hover:text-black">Blog</a>
+            </li>
+            <li>
+              <a href="ContactPage.html" class="hover:text-black">Contact</a>
+            </li>
+            <li><a href="#" class="hover:text-black">About us</a></li>
+          </ul>
+          <div class="flex items-center space-x-4 text-gray-600">
+            <a href="#" class="hover:text-black" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f text-xl"></i>
+            </a>
+            <a href="#" class="hover:text-black" aria-label="Twitter">
+              <i class="fa-brands fa-twitter text-xl"></i>
+            </a>
+            <a href="#" class="hover:text-black" aria-label="Instagram">
+              <i class="fa-brands fa-instagram text-xl"></i>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="py-20 bg-linear-to-b from-white to-blue-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <h1 class="text-6xl font-bold text-gray-900 text-center mb-16">
+          Contact us
+        </h1>
+
+        <div class="flex flex-col md:flex-row gap-12 items-start">
+          <div class="shrink-0">
+            <div
+              class="bg-linear-to-br from-blue-100 to-blue-200 rounded-3xl p-8 w-80"
+            >
+              <img
+                src="../images/ContactPage/chef-thumb-up.png"
+                alt="Chef"
+                class="w-full h-auto"
+              />
+            </div>
+          </div>
+
+          <div class="flex-1">
+            <form class="space-y-8">
+              <div class="flex flex-col md:flex-row gap-6">
+                <div class="flex-1">
+                  <label
+                    class="block text-sm font-medium text-gray-700 mb-3 uppercase tracking-wide"
+                    >Name</label
+                  >
+                  <input
+                    type="text"
+                    placeholder="Enter your name..."
+                    class="w-full px-6 py-4 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  />
+                </div>
+                <div class="flex-1">
+                  <label
+                    class="block text-sm font-medium text-gray-700 mb-3 uppercase tracking-wide"
+                    >Email Address</label
+                  >
+                  <input
+                    type="email"
+                    placeholder="Your email address..."
+                    class="w-full px-6 py-4 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  />
+                </div>
+              </div>
+
+              <div class="flex flex-col md:flex-row gap-6">
+                <div class="flex-1">
+                  <label
+                    class="block text-sm font-medium text-gray-700 mb-3 uppercase tracking-wide"
+                    >Subject</label
+                  >
+                  <input
+                    type="text"
+                    placeholder="Enter subject..."
+                    class="w-full px-6 py-4 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  />
+                </div>
+                <div class="flex-1">
+                  <label
+                    class="block text-sm font-medium text-gray-700 mb-3 uppercase tracking-wide"
+                    >Enquiry Type</label
+                  >
+                  <div class="relative">
+                    <select
+                      class="w-full px-6 py-4 border border-gray-300 rounded-2xl appearance-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white"
+                    >
+                      <option>Advertising</option>
+                      <option>Partnership</option>
+                      <option>General Inquiry</option>
+                      <option>Support</option>
+                    </select>
+                    <div
+                      class="absolute inset-y-0 right-4 flex items-center pointer-events-none"
+                    >
+                      <i class="fa-solid fa-chevron-down text-gray-400"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <label
+                  class="block text-sm font-medium text-gray-700 mb-3 uppercase tracking-wide"
+                  >Messages</label
+                >
+                <textarea
+                  placeholder="Enter your messages..."
+                  rows="6"
+                  class="w-full px-6 py-4 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="bg-black text-white px-16 py-5 rounded-2xl font-semibold hover:bg-gray-800 transition-colors text-lg"
+              >
+                Submit
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div
+          class="relative bg-linear-to-br from-blue-100 to-blue-200 rounded-3xl px-12 py-16 overflow-hidden"
+        >
+          <div class="relative z-10 text-center max-w-2xl mx-auto">
+            <h2 class="text-5xl font-bold text-gray-900 mb-6">
+              Deliciousness to your inbox
+            </h2>
+            <p class="text-gray-600 text-lg mb-10">
+              Lorem ipsum dolor sit amet, consectetuipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqut enim ad
+              minim
+            </p>
+
+            <div class="flex gap-4 justify-center">
+              <input
+                type="email"
+                placeholder="Your email address..."
+                class="flex-1 max-w-md px-6 py-4 border border-gray-300 rounded-3xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white"
+              />
+              <button
+                type="submit"
+                class="bg-black text-white px-12 py-4 rounded-3xl font-semibold hover:bg-gray-800 transition-colors"
+              >
+                Subscribe
+              </button>
+            </div>
+          </div>
+
+          <img
+            src="../images/ContactPage/salad floating.png"
+            alt="Salad"
+            class="absolute bottom-0 left-8 w-80 h-auto object-contain"
+          />
+
+          <img
+            src="../images/ContactPage/rucola.png"
+            alt="Rucola"
+            class="absolute top-32 left-32 w-32 h-auto object-contain"
+          />
+
+          <img
+            src="../images/ContactPage/food-salad.png"
+            alt="Food Salad"
+            class="absolute -bottom-20 right-0 w-96 h-auto object-contain"
+          />
+
+          <img
+            src="../images/ContactPage/rucola.png"
+            alt="Rucola"
+            class="absolute top-24 right-32 w-40 h-auto object-contain"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-5xl font-bold text-gray-900 text-center mb-16">
+          Check out the delicious recipe
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div
+            class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col"
+          >
+            <div class="relative">
+              <img
+                src="../images/ContactPage/Mixed Tropical Fruit Salad with Superfood Boosts .png"
+                alt="Mixed Tropical Fruit Salad with Superfood Boosts"
+                class="w-full h-64 object-cover"
+              />
+              <button
+                class="absolute top-4 right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-red-50 transition-colors"
+              >
+                <i class="fa-solid fa-heart text-gray-400"></i>
+              </button>
+            </div>
+            <div class="p-6 flex flex-col grow">
+              <h3 class="text-xl font-bold text-gray-900 mb-4 grow">
+                Mixed Tropical Fruit Salad with Superfood Boosts
+              </h3>
+              <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-stopwatch text-gray-700"></i>
+                  <span class="text-sm text-gray-700">30 Minutes</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-utensils text-gray-700"></i>
+                  <span class="text-sm text-gray-700">Healthy</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col"
+          >
+            <div class="relative">
+              <img
+                src="../images/ContactPage/Big and Juicy Wagyu Beef Cheeseburger.png"
+                alt="Big and Juicy Wagyu Beef Cheeseburger"
+                class="w-full h-64 object-cover"
+              />
+              <button
+                class="absolute top-4 right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-red-50 transition-colors"
+              >
+                <i class="fa-solid fa-heart text-gray-400"></i>
+              </button>
+            </div>
+            <div class="p-6 flex flex-col grow">
+              <h3 class="text-xl font-bold text-gray-900 mb-4 grow">
+                Big and Juicy Wagyu Beef Cheeseburger
+              </h3>
+              <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-stopwatch text-gray-700"></i>
+                  <span class="text-sm text-gray-700">30 Minutes</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-utensils text-gray-700"></i>
+                  <span class="text-sm text-gray-700">Western</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col"
+          >
+            <div class="relative">
+              <img
+                src="../images/ContactPage/Healthy Japanese Fried Rice with Asparagus.png"
+                alt="Healthy Japanese Fried Rice with Asparagus"
+                class="w-full h-64 object-cover"
+              />
+              <button
+                class="absolute top-4 right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-red-50 transition-colors"
+              >
+                <i class="fa-solid fa-heart text-gray-400"></i>
+              </button>
+            </div>
+            <div class="p-6 flex flex-col grow">
+              <h3 class="text-xl font-bold text-gray-900 mb-4 grow">
+                Healthy Japanese Fried Rice with Asparagus
+              </h3>
+              <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-stopwatch text-gray-700"></i>
+                  <span class="text-sm text-gray-700">30 Minutes</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-utensils text-gray-700"></i>
+                  <span class="text-sm text-gray-700">Healthy</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow flex flex-col"
+          >
+            <div class="relative">
+              <img
+                src="../images/ContactPage/Cauliflower Walnut Vegetarian Taco Meat.png"
+                alt="Cauliflower Walnut Vegetarian Taco Meat"
+                class="w-full h-64 object-cover"
+              />
+              <button
+                class="absolute top-4 right-4 w-12 h-12 bg-white rounded-full flex items-center justify-center hover:bg-red-50 transition-colors"
+              >
+                <i class="fa-solid fa-heart text-gray-400"></i>
+              </button>
+            </div>
+            <div class="p-6 flex flex-col grow">
+              <h3 class="text-xl font-bold text-gray-900 mb-4 grow">
+                Cauliflower Walnut Vegetarian Taco Meat
+              </h3>
+              <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-stopwatch text-gray-700"></i>
+                  <span class="text-sm text-gray-700">30 Minutes</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i class="fa-solid fa-utensils text-gray-700"></i>
+                  <span class="text-sm text-gray-700">Eastern</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-white border-t border-gray-200 py-16">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex justify-between items-start mb-12">
+          <div class="flex-1 max-w-md">
+            <img
+              src="../images/index/Foodieland.png"
+              alt="Foodieland"
+              class="h-8 mb-6"
+            />
+            <p class="text-gray-600 leading-relaxed">
+              Lorem ipsum dolor sit amet, consectetuipisicing elit,
+            </p>
+          </div>
+          <div class="flex gap-20">
+            <div>
+              <ul class="space-y-3">
+                <li>
+                  <a
+                    href="index.html"
+                    class="text-gray-900 hover:text-black font-medium"
+                    >Recipes</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="BlogListPage.html"
+                    class="text-gray-900 hover:text-black font-medium"
+                    >Blog</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="ContactPage.html"
+                    class="text-gray-900 hover:text-black font-medium"
+                    >Contact</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="text-gray-900 hover:text-black font-medium"
+                    >About us</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div
+          class="border-t border-gray-200 pt-8 flex justify-between items-center"
+        >
+          <p class="text-gray-500 text-sm">
+            © 2020 Flowbase. Powered by
+            <span class="text-orange-500">Webflow</span>
+          </p>
+          <div class="flex items-center gap-6">
+            <a
+              href="#"
+              class="text-gray-900 hover:text-black"
+              aria-label="Facebook"
+            >
+              <i class="fa-brands fa-facebook-f text-xl"></i>
+            </a>
+            <a
+              href="#"
+              class="text-gray-900 hover:text-black"
+              aria-label="Twitter"
+            >
+              <i class="fa-brands fa-twitter text-xl"></i>
+            </a>
+            <a
+              href="#"
+              class="text-gray-900 hover:text-black"
+              aria-label="Instagram"
+            >
+              <i class="fa-brands fa-instagram text-xl"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
