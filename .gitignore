@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+output.css
+
+# Environment variables (Sensitive data!)
+.env
+.env.local
+
+# Debug logs
+npm-debug.log*
+yarn-error.log*
